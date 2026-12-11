@@ -11,6 +11,6 @@
 3. **Score the perturbation.** Sum the KL divergence in both directions to get one score for focal gene $g$ and sample $s$.
 
 <p align="center">
-  <img src="./assets/smbm-equation.png" alt="Symmetric KL divergence" width="680">
+  <img src="./assets/smbm-equation.png" alt="Symmetric KL divergence" width="170">
 </p>
 
