@@ -15,9 +15,3 @@ $$
 = D_{\mathrm{KL}}(P_g \Vert Q_{g,s})
 + D_{\mathrm{KL}}(Q_{g,s} \Vert P_g).
 $$
-
-
-
-## Interpreting scores
-
-A high score means that adding the query sample substantially changed the fitted distribution of a neighborhood. It can reflect shifts in mean expression, covariance, or both. The score describes the neighborhood centered on a gene. When comparing samples across a time course or across stages, document how the reference set was chosen and how neighborhood scores were summarized. Use the resulting patterns to prioritize neighborhoods and candidate transition points for follow-up analysis.
