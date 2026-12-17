@@ -30,7 +30,7 @@ Here $\kappa$ is the case-to-control noise variance ratio. Only genes in the nei
 
 To keep one gene from dominating the neighborhood fit, we limit the largest absolute loading to twice the smallest nonzero one. We also require the mean absolute correlation within the neighborhood to stay at or above its reference value.
 
-We then fit the same model to each gene on its own. For a standardized sample $z$, the V20 score measures how much the best neighborhood fit improves the Gaussian log likelihood over the best single-gene fit.
+We then fit the same model to each gene on its own. For a standardized sample $z$, the V2 score measures how much the best neighborhood fit improves the Gaussian log likelihood over the best single-gene fit.
 
 $$
 S_{\mathrm{V20}}(z) = \max\left(0,\ \hat{\ell}_{\mathrm{neighborhood}}(z) - \hat{\ell}_{\mathrm{single}}(z)\right)
