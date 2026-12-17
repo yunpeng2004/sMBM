@@ -1,6 +1,7 @@
 # sMBM
 
 **Single-sample scoring of gene-network perturbations for critical transition analysis.**
+**Note: main.m is the fundamental algorithm and V2 is the improvement**
 
 ## Method
 
