@@ -38,3 +38,7 @@ $$
 
 If one gene explains the sample just as well, the score is zero. A high score means that the expression pattern across neighboring genes provides a substantially better fit.
 
+<p align="center">
+  <img src="./assets/compare.png" alt="Comparation Between Different Method" width="1200">
+</p>
+
