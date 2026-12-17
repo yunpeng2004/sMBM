@@ -33,7 +33,7 @@ To keep one gene from dominating the neighborhood fit, we limit the largest abso
 We then fit the same model to each gene on its own. For a standardized sample $z$, the V20 score measures how much the best neighborhood fit improves the Gaussian log likelihood over the best single-gene fit.
 
 $$
-S_{\mathrm{V20}}(z)=\max\left\{0,\ \hat{\ell}_{\mathrm{neighborhood}}(z)-\hat{\ell}_{\mathrm{single}}(z)\right\}
+S_{\mathrm{V20}}(z) = \max\left(0,\ \hat{\ell}_{\mathrm{neighborhood}}(z) - \hat{\ell}_{\mathrm{single}}(z)\right)
 $$
 
 If one gene explains the sample just as well, the score is zero. A high score means that the expression pattern across neighboring genes provides a substantially better fit.
